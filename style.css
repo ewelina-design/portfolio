@@ -209,7 +209,11 @@ section {
 
 .home-img img {
     position: relative;
-    width: 18vw;
+    width: 14vw;
+    height: 14vw;
+    max-width: 220px;
+    max-height: 220px;
+    object-fit: cover;
     border-radius: 50%;
     border: 3px solid #a14a57;
     box-shadow: 0 0 5px #6e1f2a, /* Delikatny, wewnętrzny blask (z nawiasami) */
